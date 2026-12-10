@@ -12,10 +12,8 @@ A hands-on Active Directory lab built on **VMware Workstation Pro**. It covers i
 3. [Network Configuration](#network-configuration)
 4. [Implementation Steps](#implementation-steps)
 5. [Active Directory Structure](#active-directory-structure)
-6. [Verification](#verification)
-7. [Screenshots](#screenshots)
-8. [Skills Demonstrated](#skills-demonstrated)
-9. [Future Improvements](#future-improvements)
+6. [Skills Demonstrated](#skills-demonstrated)
+
 
 ---
 
@@ -149,45 +147,8 @@ Pardhu.com
 |------|------|
 | Windows 11 client (CLINT-MAC...) | Computer |
 
----
 
-## Verification
 
-Commands used to confirm the setup works:
-
-```powershell
-# On the Domain Controller
-Get-ADDomain
-Get-ADOrganizationalUnit -Filter * | Select Name, DistinguishedName
-Get-ADUser -Filter * -SearchBase "OU=Users,OU=DC01-Practice,DC=Pardhu,DC=com" | Select Name
-
-# On the Windows 11 client
-ipconfig /all
-nslookup Pardhu.com
-echo %USERDOMAIN%
-gpupdate /force
-```
-
-Expected results:
-- `nslookup Pardhu.com` resolves to `192.168.164.131`.
-- The client shows `Pardhu` as its domain.
-- The client's computer account is visible in AD Users and Computers.
-- A domain user can sign in on the Windows 11 machine.
-
----
-
-## Screenshots
-
-Place the screenshots in an `images/` folder and update the file names below.
-
-| Description | Screenshot |
-|-------------|------------|
-| Users OU with department descriptions | `![Users OU](images/ad-users.png)` |
-| Groups OU | `![Groups OU](images/ad-groups.png)` |
-| Computers OU with the domain-joined client | `![Computers OU](images/ad-computers.png)` |
-| Server static IP configuration | `![Server IP](images/server-ip.png)` |
-
----
 
 ## Skills Demonstrated
 
@@ -199,7 +160,7 @@ Place the screenshots in an `images/` folder and update the file names below.
 - Security vs. distribution groups
 - Static IP and DNS configuration
 - Joining Windows 11 clients to a domain
-- Basic troubleshooting with `ipconfig` and `nslookup`
+
 
 
 ## Author
