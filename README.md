@@ -201,17 +201,6 @@ Place the screenshots in an `images/` folder and update the file names below.
 - Joining Windows 11 clients to a domain
 - Basic troubleshooting with `ipconfig` and `nslookup`
 
----
-
-## Future Improvements
-
-- [ ] Add Group Policy Objects (password policy, drive mapping, wallpaper)
-- [ ] Add users to their department groups and set up shared folders with NTFS permissions
-- [ ] Configure DHCP on the server
-- [ ] Practise password resets and account unlocks as a helpdesk exercise
-- [ ] Set up a second Domain Controller for redundancy
-
----
 
 ## Author
 
