@@ -129,8 +129,8 @@ Pardhu.com
 | Kagiso Rabada | Finance |
 | Martin Guptill | Finance |
 | Mitchell Starc | Finance |
-| Rashid Khan | HR |
-| Shai Hope | HR |
+| Rashid Khan | IT |
+| Shai Hope | Finance |
 | Virat Kohli | HR |
 
 ### Groups (`DC01-Practice/Groups`)
