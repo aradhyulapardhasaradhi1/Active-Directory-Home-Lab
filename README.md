@@ -37,7 +37,7 @@ A hands-on Active Directory lab built on **VMware Workstation Pro**. It covers i
 |----|----|------|
 | DC01 | Windows Server 2025 | Domain Controller, DNS |
 | Client | Windows 11 Enterprise | Domain-joined workstation |
-| RHEL | Red Hat Enterprise Linux | Linux practice (not part of the domain) |
+
 
 ---
 
