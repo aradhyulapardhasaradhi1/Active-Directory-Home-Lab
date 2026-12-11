@@ -11,10 +11,8 @@ A hands-on Active Directory lab built on **VMware Workstation Pro**. It covers i
 3. [Network Configuration](#network-configuration)
 4. [Implementation Steps](#implementation-steps)
 5. [Active Directory Structure](#active-directory-structure)
-6. [Verification](#verification)
-7. [Screenshots](#screenshots)
-8. [Skills Demonstrated](#skills-demonstrated)
-9. [Future Improvements](#future-improvements)
+6. [Skills Demonstrated](#skills-demonstrated)
+
 
 ---
 
