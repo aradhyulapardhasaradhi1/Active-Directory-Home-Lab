@@ -1,4 +1,3 @@
-# Active-Directory-Home-Lab
 # Active Directory Home Lab: Windows Server 2025 & Windows 11
 
 A hands-on Active Directory lab built on **VMware Workstation Pro**. It covers installing AD DS, creating a domain, designing an OU structure, creating users and groups, and joining a Windows 11 client to the domain.
@@ -12,8 +11,10 @@ A hands-on Active Directory lab built on **VMware Workstation Pro**. It covers i
 3. [Network Configuration](#network-configuration)
 4. [Implementation Steps](#implementation-steps)
 5. [Active Directory Structure](#active-directory-structure)
-6. [Skills Demonstrated](#skills-demonstrated)
-
+6. [Verification](#verification)
+7. [Screenshots](#screenshots)
+8. [Skills Demonstrated](#skills-demonstrated)
+9. [Future Improvements](#future-improvements)
 
 ---
 
@@ -92,7 +93,7 @@ In **Active Directory Users and Computers**:
 
 ### 6. Create users and groups
 - Created users in the `Users` OU and set the **Description** field to the department.
-- Created security and distribution groups in the `Groups` OU.
+- Created the Finance, HR, IT and Disabled-Users security groups in the `Groups` OU.
 
 ### 7. Join Windows 11 to the domain
 - Set the client's preferred DNS to the server IP (`192.168.164.131`).
@@ -126,10 +127,10 @@ Pardhu.com
 | Ben Stokes | IT |
 | David Warner | IT |
 | Jos Buttler | IT |
-| Kagiso Rabada | Finance |
+| Kagiso Rabada | IT |
 | Martin Guptill | Finance |
 | Mitchell Starc | Finance |
-| Rashid Khan | IT |
+| Rashid Khan | Finance |
 | Shai Hope | Finance |
 | Virat Kohli | HR |
 
@@ -138,16 +139,15 @@ Pardhu.com
 | Group | Type |
 |-------|------|
 | Finance | Security Group |
-| HR | Distribution Group |
+| HR | Security Group |
 | IT | Security Group |
+| Disabled-Users | Security Group |
 
 ### Computers (`DC01-Practice/Computers`)
 
 | Name | Type |
 |------|------|
 | Windows 11 client (CLINT-MAC...) | Computer |
-
-
 
 
 ## Skills Demonstrated
@@ -157,10 +157,10 @@ Pardhu.com
 - Active Directory Domain Services (AD DS) and DNS setup
 - Domain, forest and OU design
 - User, group and computer account management
-- Security vs. distribution groups
+- Security group management
 - Static IP and DNS configuration
 - Joining Windows 11 clients to a domain
-
+- Basic troubleshooting with `ipconfig` and `nslookup`
 
 
 ## Author
